@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 2 |
-| Medium | 3 |
+| Medium | 4 |
 | Hard | 0 |
-| **Total** | **5** |
+| **Total** | **6** |
 
 ## Solutions
 
@@ -20,3 +20,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 3 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Medium | [Solution](Medium/depth-first-traversal-for-a-graph.py) |
 | 4 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Medium | [Solution](Medium/depth-first-traversal-for-a-graph.py) |
 | 5 | [Find The Number Of Islands](https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1) | Medium | [Solution](Medium/find-the-number-of-islands.py) |
+| 6 | [Find The Number Of Islands](https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1) | Medium | [Solution](Medium/find-the-number-of-islands.py) |
