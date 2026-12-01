@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 2 |
-| Medium | 0 |
+| Medium | 1 |
 | Hard | 0 |
-| **Total** | **2** |
+| **Total** | **3** |
 
 ## Solutions
 
@@ -17,3 +17,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 |---|---------|------------|----------|
 | 1 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.py) |
 | 2 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.py) |
+| 3 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Medium | [Solution](Medium/depth-first-traversal-for-a-graph.py) |
