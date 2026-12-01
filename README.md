@@ -6,13 +6,14 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 1 |
+| Easy | 2 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **1** |
+| **Total** | **2** |
 
 ## Solutions
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.py) |
+| 2 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.py) |
