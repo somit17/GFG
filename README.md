@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 3 |
+| Easy | 4 |
 | Medium | 5 |
 | Hard | 0 |
-| **Total** | **8** |
+| **Total** | **9** |
 
 ## Solutions
 
@@ -23,3 +23,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 6 | [Find The Number Of Islands](https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1) | Medium | [Solution](Medium/find-the-number-of-islands.py) |
 | 7 | [Flood Fill Algorithm1856](https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1) | Medium | [Solution](Medium/flood-fill-algorithm1856.py) |
 | 8 | [Check If There Is A Direct Edge Between Two Vertices](https://www.geeksforgeeks.org/problems/check-if-there-is-a-direct-edge-between-two-vertices/1) | Easy | [Solution](Easy/check-if-there-is-a-direct-edge-between-two-vertices.py) |
+| 9 | [Check If There Is A Direct Edge Between Two Vertices](https://www.geeksforgeeks.org/problems/check-if-there-is-a-direct-edge-between-two-vertices/1) | Easy | [Solution](Easy/check-if-there-is-a-direct-edge-between-two-vertices.py) |
